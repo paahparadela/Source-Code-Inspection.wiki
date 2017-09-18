@@ -15,5 +15,5 @@ sua operação.
 
 ### 1.2 Diagrama dos Casos de Uso
 
-![Diagrama de casos de uso](https://1drv.ms/i/s!Akm1pIMsXjj-rXAU7Q_hVFSdN9Ur)
+![Diagrama de casos de uso](https://i.imgur.com/xncAM4c.png?1)
 ***
