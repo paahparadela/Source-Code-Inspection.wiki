@@ -43,8 +43,61 @@ nota de papel-moeda.
 
 `Pontos de Extensão` N/D
 
+![Fluxo Principal](https://i.imgur.com/JH8QOvc.png)
 
+![Fluxo de Excecao](https://i.imgur.com/WVPDJkQ.png)
 
+#### 1.3.2 CSU02 – Solicitar bilhete
+
+`Identificador` CSU02
+
+`Nome` Solicitar bilhete
+
+`Atores` Cliente
+
+`Sumário` Um único bilhete de transporte é impresso
+
+`Complexidade` Fácil
+
+`Regras de Negócio` N/D
+
+`Pré-condições` N/D
+
+`Pós-condição` Um bilhete impresso e seu valor é debitado do saldo disponível
+
+`Pontos de Inclusão` N/D
+
+`Pontos de Extensão` N/D
+
+![Fluxo de Excecao](https://i.imgur.com/wHRQIPe.png)
+
+![Fluxo de Excecao](https://i.imgur.com/vq6O3Rs.png)
+
+#### 1.3.2 CSU03 – Solicitar troco
+
+`Identificador` CSU03
+
+`Nome` Solicitar troco
+
+`Atores` Cliente
+
+`Sumário` O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
+
+`Complexidade` Fácil
+
+`Regras de Negócio` N/D
+
+`Pré-condições` N/D
+
+`Pós-condição` O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.
+
+`Pontos de Inclusão` N/D
+
+`Pontos de Exclusão` N/D
+
+![Fluxo de Excecao](https://i.imgur.com/n4vmcJa.png)
+
+### 1.4 Protótipos
 
 
 ***
