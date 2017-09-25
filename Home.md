@@ -99,5 +99,6 @@ nota de papel-moeda.
 
 ### 1.4 Protótipos
 
+![Fluxo de Excecao](https://i.imgur.com/hh4ANRd.png)
 
 ***
