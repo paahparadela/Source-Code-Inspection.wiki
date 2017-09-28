@@ -105,6 +105,22 @@ nota de papel-moeda.
 
 ### 2.1 Diagrama de Classes Principal
 
+![Fluxo de Excecao](https://i.imgur.com/g1h0udZ.png)
 
+### 2.2 Diagrama de Classes de interação
+
+![Fluxo de Excecao](https://i.imgur.com/ntkhtNT.png)
+
+### 2.3 Diagrama de Seqüência – Inserir dinheiro
+
+![Fluxo de Excecao](https://i.imgur.com/zSX6xgE.png)
+
+### 2.4 Diagrama de Seqüência – Solicitar bilhete
+
+![Fluxo de Excecao](https://i.imgur.com/L2BAAz4.png)
+
+### 2.5 Diagrama de Seqüência  – Solicitar troco
+
+![Fluxo de Excecao](https://i.imgur.com/4i3O8QJ.png)
 
 ***
