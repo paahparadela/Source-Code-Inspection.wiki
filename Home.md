@@ -45,7 +45,7 @@ nota de papel-moeda.
 
 ![Fluxo Principal](https://i.imgur.com/JH8QOvc.png)
 
-![Fluxo de Excecao](https://i.imgur.com/WVPDJkQ.png)
+![Fluxo de Excecao](https://i.imgur.com/ic67rjK.png)
 
 #### 1.3.2 CSU02 – Solicitar bilhete
 
