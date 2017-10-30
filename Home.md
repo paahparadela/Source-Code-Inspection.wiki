@@ -35,7 +35,7 @@ nota de papel-moeda.
 
 `Regras de Negócio` N/D
 
-`Pré-condições` N/D
+`Pré-condições` A máquina deve possuir bilhetes disponíveis para ser possível efetuar a compra.
 
 `Pós-condição` O valor inserido é adicionado ao saldo total disponível.
 
